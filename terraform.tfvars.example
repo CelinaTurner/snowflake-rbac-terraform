@@ -1,0 +1,18 @@
+# Copy to terraform.tfvars and fill in, OR export as TF_VAR_* environment
+# variables (preferred — keeps secrets out of files entirely).
+#
+#   export TF_VAR_snowflake_organization_name="MYORG"
+#   export TF_VAR_snowflake_account_name="MYACCOUNT"
+#   export TF_VAR_snowflake_user="TERRAFORM_SVC"
+#   export TF_VAR_snowflake_private_key="$(cat ~/.snowflake/terraform_svc.p8)"
+#
+# Never commit a real terraform.tfvars containing the private key — it is
+# excluded by .gitignore.
+
+snowflake_organization_name = "MYORG"
+snowflake_account_name      = "MYACCOUNT"
+snowflake_user              = "TERRAFORM_SVC"
+# snowflake_private_key      = "-----BEGIN PRIVATE KEY----- ..."
+
+environment          = "DEV"
+monthly_credit_quota = 50
